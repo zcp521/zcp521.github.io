@@ -458,7 +458,7 @@ tagline: "&nbsp;"
     <h3 style="border-bottom: 2px solid #159957; padding-bottom: 0.3rem; font-size: 1.4rem; color: #159957;">FASHI DR2 Supplementary Materials</h3>
 
     <ol class="fashi-list">
-      <li>The full paper can be downloaded in <a href="https://ui.adsabs.harvard.edu/abs/2026arXiv260631539Z/abstract" target="_blank" class="fashi-link">The FAST All Sky H I Survey DR2: the FASHI Catalog and the H I Mass Function</a></li>
+      <li>The full paper can be downloaded in <a href="https://scixplorer.org/abs/2026arXiv260631539Z/abstract" target="_blank" class="fashi-link">The FAST All Sky H I Survey DR2: the FASHI Catalog and the H I Mass Function</a></li>
       <li>The complete Table 2 containing 156,411 sources can be accessed in <a href="https://pan.cstcloud.cn/s/XfSZ82LQc4" target="_blank" class="fashi-link">FASHI DR2 Extragalactic H I Source Catalog</a></li>
       <li>The complete Table 3 containing 28,352 sources can be accessed in <a href="https://pan.cstcloud.cn/s/XfSZ82LQc4" target="_blank" class="fashi-link">Cross-matched catalog of FASHI and ALFALFA sources</a></li>
     </ol>
@@ -536,37 +536,37 @@ tagline: "&nbsp;"
      <div class="pub-item">
       <div class="pub-title">Weak Evolution of Cosmic Atomic Hydrogen over the Past 4.5 Billion Years</div>
       <div class="pub-authors">Zhang, Chuan-Peng; Guo, Hong; Gu, Yizhou; Saintonge, Amélie; Yang, Xiaohu; Scholte, Dirk; Zhu, Ming; Jiang, Peng; Zou, Hu; Saraf, Manasvee; Ma, Wenlin; Wang, Yirong; Jing, Y. P.; Zheng, Zheng; Ding, Zhejie; Aguilar, J.; Ahlen, S.; Bianchi, D.; Brooks, D.; Claybaugh, T.; de la Macorra, A.; Doel, P.; Gaztañaga, E.; Gutierrez, G.; Ishak, M.; Joyce, R.; Juneau, S.; Kehoe, R.; Kirkby, D.; Kremin, A.; Lahav, O.; Lamman, C.; Landriau, M.; Le Guillou, L.; Manera, M.; Meisner, A.; Miquel, R.; Moustakas, J.; Nadathur, S.; Percival, W. J.; Prada, F.; Pérez-Ràfols, I.; Rossi, G.; Sanchez, E.; Schlegel, D.; Schubnell, M.; Seo, H.; Silber, J.; Sprayberry, D.; Tarlé, G.; Weaver, B. A.; FASHI Collaboration</div>
-       <div class="pub-ref"><a href="https://ui.adsabs.harvard.edu/abs/2026arXiv260705326Z/abstract" target="_blank" class="fashi-link">2026arXiv260705326Z</a></div>
+       <div class="pub-ref"><a href="https://scixplorer.org/abs/2026arXiv260705326Z/abstract" target="_blank" class="fashi-link">2026arXiv260705326Z</a></div>
      </div>
 
       <div class="pub-item"> 
       <div class="pub-title">"FASHI DR2: A Catalog of 132 Low-Redshift HI 21 cm Absorption Systems"
       </div> <div class="pub-authors">Zhang, Chuan-Peng; Zhu, Ming; Jiang, Peng; Guo, Hong; Gu, Yizhou; Cheng, Cheng; Xu, Jin-Long; Yu, Nai-Ping; Liu, Xiao-Lan; Zhang, Bo</div> 
-      <div class="pub-ref"><a href="https://ui.adsabs.harvard.edu/abs/2026arXiv260823385Z/abstract" target="_blank" class="fashi-link">2026arXiv260823385Z</a>
+      <div class="pub-ref"><a href="https://scixplorer.org/abs/2026arXiv260823385Z/abstract" target="_blank" class="fashi-link">2026arXiv260823385Z</a>
       </div> </div>
 
       <div class="pub-item">
         <div class="pub-title">The FAST All Sky H I Survey DR2: the FASHI Catalog and the H I Mass Function</div>
         <div class="pub-authors">Zhang, Chuan-Peng; Zhu, Ming; Jiang, Peng; Guo, Hong; Xu, Jin-Long; Liu, Xiao-Lan; Yu, Nai-Ping; Cheng, Cheng; Wang, Jing; Wang, Jie; FAST Collaboration</div>
-        <div class="pub-ref"><a href="https://ui.adsabs.harvard.edu/abs/2026SCPMA..6929811Z/abstract" target="_blank" class="fashi-link">2026SCPMA..6929811Z</a></div>
+        <div class="pub-ref"><a href="https://scixplorer.org/abs/2026SCPMA..6929811Z/abstract" target="_blank" class="fashi-link">2026SCPMA..6929811Z</a></div>
       </div>
 
       <div class="pub-item">
         <div class="pub-title">FASHI: An Untargeted Survey of the 21 cm H I Absorption Galaxies with FAST</div>
         <div class="pub-authors">Zhang, Chuan-Peng; Zhu, Ming; Jiang, Peng; Cheng, Cheng; Xu, Jin-Long; Yu, Nai-Ping; Liu, Xiao-Lan; Zhang, Bo</div>
-        <div class="pub-ref"><a href="https://ui.adsabs.harvard.edu/abs/2025ApJS..276....6Z/abstract" target="_blank" class="fashi-link">2025ApJS..276....6Z</a></div>
+        <div class="pub-ref"><a href="https://scixplorer.org/abs/2025ApJS..276....6Z/abstract" target="_blank" class="fashi-link">2025ApJS..276....6Z</a></div>
       </div>
 
       <div class="pub-item">
         <div class="pub-title">FASHI: A Search for Extragalactic OH Megamasers with FAST</div>
         <div class="pub-authors">Zhang, Chuan-Peng; Cheng, Cheng; Zhu, Ming; Jiang, Peng</div>
-        <div class="pub-ref"><a href="https://ui.adsabs.harvard.edu/abs/2024ApJ...971..131Z/abstract" target="_blank" class="fashi-link">2024ApJ...971..131Z</a></div>
+        <div class="pub-ref"><a href="https://scixplorer.org/abs/2024ApJ...971..131Z/abstract" target="_blank" class="fashi-link">2024ApJ...971..131Z</a></div>
       </div>
 
       <div class="pub-item">
         <div class="pub-title">The FAST All Sky H I Survey (FASHI): The First Release of Catalog</div>
         <div class="pub-authors">Zhang, Chuan-Peng; Zhu, M.; Jiang, P.; Cheng, C.; Wang, J.; Wang, J.; Xu, J.-L.; Liu, X.-L.; Yu, N.-P.; Qian, L.; Yu, H.; Ai, M.; Jing, Y.; Xu, C.; Liu, Z.; Guan, X.; Sun, C.; Yang, Q.; Huang, M.; Hao, Q.; FAST Collaboration</div>
-        <div class="pub-ref"><a href="https://ui.adsabs.harvard.edu/abs/2024SCPMA..6719511Z/abstract" target="_blank" class="fashi-link">2024SCPMA..6719511Z</a></div>
+        <div class="pub-ref"><a href="https://scixplorer.org/abs/2024SCPMA..6719511Z/abstract" target="_blank" class="fashi-link">2024SCPMA..6719511Z</a></div>
       </div>
 
     </div>
