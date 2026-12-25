@@ -209,7 +209,7 @@ tagline: "&nbsp;"
   <h2 class="section-title">PhD and Master Theses</h2>
 
   <div class="pub-item-wrapper">
-    <span class="pub-number">2</span>
+    <span class="pub-number">1</span>
     <span class="pub-item">
       <span class="authors"><strong>Zhang, Chuan-Peng</strong></span><br>
       <span class="title">"<a href="{{ site.baseurl }}/pub/thesis_phd.pdf" target="_blank" style="color: #1e6bb8;">High-Mass Star Formation and Its Initial Conditions</a>"</span><br>
@@ -219,7 +219,7 @@ tagline: "&nbsp;"
   </div>
 
   <div class="pub-item-wrapper">
-    <span class="pub-number">1</span>
+    <span class="pub-number">2</span>
     <span class="pub-item">
       <span class="authors"><strong>Zhang, Chuan-Peng</strong></span><br>
       <span class="title">"<a href="{{ site.baseurl }}/pub/thesis_master.pdf" target="_blank" style="color: #1e6bb8;">The Formaldehyde Observations and Studies of W49, W3, DR21 and NGC2024 GMCs</a>"</span><br>
