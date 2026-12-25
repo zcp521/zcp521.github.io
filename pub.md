@@ -230,13 +230,14 @@ tagline: "&nbsp;"
     <a href="https://arxiv.org/a/zhang_c_2.html" target="_blank" style="color: #1e6bb8;">arXiv</a>
   </div>
 
-<!-- 101 -->
+
+<!-- 96 -->
 <div class="pub-item-wrapper">
-  <span class="pub-number">101</span>
+  <span class="pub-number">96</span>
   <span class="pub-item">
-    <span class="authors"><strong>Zhang, Chuan-Peng</strong>; Guo, Hong; Gu, Yizhou; Saintonge, Amélie; Yang, Xiaohu; Scholte, Dirk; Zhu, Ming; Jiang, Peng; Zou, Hu; Saraf, Manasvee; Ma, Wenlin; Wang, Yirong; Jing, Y. P.; Zheng, Zheng; Ding, Zhejie; Aguilar, J.; Ahlen, S.; Bianchi, D.; Brooks, D.; Claybaugh, T.; de la Macorra, A.; Doel, P.; Gaztañaga, E.; Gutierrez, G.; Ishak, M.; Joyce, R.; Juneau, S.; Kehoe, R.; Kirkby, D.; Kremin, A.; Lahav, O.; Lamman, C.; Landriau, M.; Le Guillou, L.; Manera, M.; Meisner, A.; Miquel, R.; Moustakas, J.; Nadathur, S.; Percival, W. J.; Prada, F.; Pérez-Ràfols, I.; Rossi, G.; Sanchez, E.; Schlegel, D.; Schubnell, M.; Seo, H.; Silber, J.; Sprayberry, D.; Tarlé, G.; Weaver, B. A.; FASHI Collaboration</span><br>
-    <span class="title">"Weak Evolution of Cosmic Atomic Hydrogen over the Past 4.5 Billion Years"</span><br>
-    <span class="ref"><a href="https://scixplorer.org/abs/2026NatAs.tmp..188Z/abstract" target="_blank">2026NatAs.tmp..188Z</a></span>
+    <span class="authors"><strong>Zhang, Chuan-Peng</strong>; Guo, Hong; Gu, Yizhou; Saintonge, Amélie; Yang, Xiaohu; Scholte, Dirk; Zhu, Ming; Jiang, Peng; Zou, Hu; Saraf, Manasvee; et al.</span><br>
+    <span class="title">"Weak evolution of cosmic atomic hydrogen over the past 4.5 billion years"</span><br>
+    <span class="ref"><a href="https://scixplorer.org/abs/2026NatAs..10.1872Z/abstract" target="_blank">2026NatAs..10.1872Z</a></span>
   </span>
 </div>
 
@@ -249,6 +250,37 @@ tagline: "&nbsp;"
       <span class="ref"><a href="https://scixplorer.org/abs/2026SCPMA..6929811Z/abstract" target="_blank">2026SCPMA..6929811Z</a></span>
     </span>
   </div>
+
+
+<!-- 95 -->
+<div class="pub-item-wrapper">
+  <span class="pub-number">95</span>
+  <span class="pub-item">
+    <span class="authors">Benitez-Llambay, Alejandro; Dutta, Rajeshwari; Xu, Jin-Long; Turini, Francesco; Zhu, Ming; <strong>Zhang, Chuan-Peng</strong>; Fumagalli, Michele</span><br>
+    <span class="title">"Joint FAST and VLA observations of J1351+0039: An isolated RELHIC candidate"</span><br>
+    <span class="ref"><a href="https://scixplorer.org/abs/2026arXiv261206403B/abstract" target="_blank">2026arXiv261206403B</a></span>
+  </span>
+</div>
+
+<!-- 97 -->
+<div class="pub-item-wrapper">
+  <span class="pub-number">101</span>
+  <span class="pub-item">
+    <span class="authors">Yan, Shulan; Fang, Taotao; Jiang, Xiaochuan; Wang, Junfeng; Yu, Qingzheng; <strong>Zhang, Chuanpeng</strong>; Zhu, Ming</span><br>
+    <span class="title">"Redshifted Cool Gas in the Disturbed H I Disk of the Starburst Dwarf NGC 4214"</span><br>
+    <span class="ref"><a href="https://scixplorer.org/abs/2026ApJ..1011L..43Y/abstract" target="_blank">2026ApJ..1011L..43Y</a></span>
+  </span>
+</div>
+
+<!-- 98 -->
+<div class="pub-item-wrapper">
+  <span class="pub-number">100</span>
+  <span class="pub-item">
+    <span class="authors">Xu, Jin-Long; Benítez-Llambay, Alejandro; Zhu, Ming; <strong>Zhang, Chuan-Peng</strong>; Yu, Nai-Ping; Liu, Xiao-Lan; Ai, Mei; Zhou, Ruilei; Liu, Bin</span><br>
+    <span class="title">"Discovery of an isolated RELHIC candidate: J1351+0039"</span><br>
+    <span class="ref"><a href="https://scixplorer.org/abs/2026A&A...715L..11X/abstract" target="_blank">2026A&A...715L..11X</a></span>
+  </span>
+</div>
 
 
 <!-- 99 --><div class="pub-item-wrapper"> <span class="pub-number">99</span> <span class="pub-item"> <span class="authors">Ouyang, Xu-Jia; Zhang, Yong; <strong>Zhang, Chuan-Peng</strong>; Zhang, Li-Yun</span><br> <span class="title">"HI envelope around the carbon star V420 Vul"</span><br> <span class="ref"><a href="https://scixplorer.org/abs/2026A&A...712L..23O/abstract" target="_blank">2026A&A...712L..23O</a></span> </span> </div>
