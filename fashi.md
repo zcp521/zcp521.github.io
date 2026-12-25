@@ -536,7 +536,7 @@ tagline: "&nbsp;"
      <div class="pub-item">
       <div class="pub-title">Weak Evolution of Cosmic Atomic Hydrogen over the Past 4.5 Billion Years</div>
       <div class="pub-authors">Zhang, Chuan-Peng; Guo, Hong; Gu, Yizhou; Saintonge, Amélie; Yang, Xiaohu; Scholte, Dirk; Zhu, Ming; Jiang, Peng; Zou, Hu; Saraf, Manasvee; Ma, Wenlin; Wang, Yirong; Jing, Y. P.; Zheng, Zheng; Ding, Zhejie; Aguilar, J.; Ahlen, S.; Bianchi, D.; Brooks, D.; Claybaugh, T.; de la Macorra, A.; Doel, P.; Gaztañaga, E.; Gutierrez, G.; Ishak, M.; Joyce, R.; Juneau, S.; Kehoe, R.; Kirkby, D.; Kremin, A.; Lahav, O.; Lamman, C.; Landriau, M.; Le Guillou, L.; Manera, M.; Meisner, A.; Miquel, R.; Moustakas, J.; Nadathur, S.; Percival, W. J.; Prada, F.; Pérez-Ràfols, I.; Rossi, G.; Sanchez, E.; Schlegel, D.; Schubnell, M.; Seo, H.; Silber, J.; Sprayberry, D.; Tarlé, G.; Weaver, B. A.; FASHI Collaboration</div>
-       <div class="pub-ref"><a href="https://scixplorer.org/abs/2026NatAs.tmp..188Z/abstract" target="_blank" class="fashi-link">2026NatAs.tmp..188Z</a></div>
+       <div class="pub-ref"><a href="https://scixplorer.org/abs/2026NatAs..10.1872Z/abstract" target="_blank" class="fashi-link">2026NatAs..10.1872Z</a></div>
      </div>
 
       <div class="pub-item"> 
