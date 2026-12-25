@@ -193,6 +193,15 @@ tagline: "&nbsp;"
   </span>
 </div>
 
+<div class="pub-item-wrapper">
+  <span class="pub-number">3</span>
+  <span class="pub-item">
+    <span class="authors"><strong>Zhang, Chuan-Peng</strong>; Guo, Hong; Gu, Yizhou; Saintonge, Amélie; Yang, Xiaohu; Scholte, Dirk; Zhu, Ming; Jiang, Peng; Zou, Hu; Saraf, Manasvee; et al.</span><br>
+    <span class="title">"Weak evolution of cosmic atomic hydrogen over the past 4.5 billion years"</span><br>
+    <span class="ref"><a href="https://scixplorer.org/abs/2026NatAs..10.1872Z/abstract" target="_blank">2026NatAs..10.1872Z</a></span>
+  </span>
+</div>
+
 
   <!-- ============================== -->
   <!-- Theses -->
