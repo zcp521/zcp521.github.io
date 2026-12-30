@@ -377,7 +377,7 @@ tagline: "&nbsp;"
 
     <!-- DR2 -->
     <h3 style="margin-top: 2.5rem;">
-      <a href="https://pan.cstcloud.cn/s/XfSZ82LQc4" target="_blank" class="fashi-link">
+      <a href="https://pan.cstcloud.cn/s/gn4baWmiTcc" target="_blank" class="fashi-link">
         FASHI DR2 (2026): The FASHI Catalog and the H I Mass Function
       </a>
     </h3>
