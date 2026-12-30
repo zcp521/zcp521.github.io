@@ -458,7 +458,7 @@ tagline: "&nbsp;"
     <h3 style="border-bottom: 2px solid #159957; padding-bottom: 0.3rem; font-size: 1.4rem; color: #159957;">FASHI DR2 Supplementary Materials</h3>
 
     <ol class="fashi-list">
-      <li>The full paper can be downloaded in <a href="https://scixplorer.org/abs/2026arXiv260631539Z/abstract" target="_blank" class="fashi-link">The FAST All Sky H I Survey DR2: the FASHI Catalog and the H I Mass Function</a></li>
+      <li>The full paper can be downloaded in <a href="https://scixplorer.org/abs/2026SCPMA..6929811Z/abstract" target="_blank" class="fashi-link">The FAST All Sky H I Survey DR2: the FASHI Catalog and the H I Mass Function</a></li>
       <li>The complete Table 2 containing 156,411 sources can be accessed in <a href="https://pan.cstcloud.cn/s/gn4baWmiTcc" target="_blank" class="fashi-link">FASHI DR2 Extragalactic H I Source Catalog</a></li>
       <li>The complete Table 3 containing 28,352 sources can be accessed in <a href="https://pan.cstcloud.cn/s/gn4baWmiTcc" target="_blank" class="fashi-link">Cross-matched catalog of FASHI and ALFALFA sources</a></li>
     </ol>
